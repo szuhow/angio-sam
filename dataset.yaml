@@ -1,0 +1,10 @@
+# YOLOv8 dataset config
+path: dataset
+train: images  # folder z obrazami treningowymi
+val: images    # folder z obrazami walidacyjnymi (możesz rozdzielić jeśli chcesz)
+
+# Nazwy klas (w kolejności jak w COCO)
+names:
+  0: artery
+# Dodaj kolejne klasy jeśli są w Twoim COCO, np.:
+  1: vein

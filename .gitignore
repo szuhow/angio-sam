@@ -1,0 +1,13 @@
+# do not send big files and pth or pt
+*.zip
+*.tar.gz
+*.7z
+*.pth
+*.pt
+medsam/
+dataset/images/
+binary_vessel_runs/
+runs/
+checkpoints/
+yolo_binary_dataset/
+yolo_dataset/

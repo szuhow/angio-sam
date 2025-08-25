@@ -1,0 +1,15 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Run SAM Artery Segmentation",
+            "type": "shell",
+            "command": "${workspaceFolder}/.venv/bin/python",
+            "args": [
+                "sam_artery_segmentation.py"
+            ],
+            "group": "build",
+            "problemMatcher": []
+        }
+    ]
+}
